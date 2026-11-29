@@ -42,7 +42,7 @@
         "nswdpc/silverstripe-elemental-modeladmin": "^2",
         "nswdpc/silverstripe-elemental-publications": "^2 || ^3",
         "nswdpc/silverstripe-elemental-quickgallery": "^2",
-        "nswdpc/silverstripe-schema-specialannouncement": "^2",
+        "nswdpc/silverstripe-schema-specialannouncement": "^2 || ^3",
         "nswdpc/silverstripe-elemental-slider": "^2 || ^3",
         "nswdpc/silverstripe-elemental-taxonomy": "^2",
         "nswdpc/silverstripe-recaptcha-v3-userforms": "^2",
