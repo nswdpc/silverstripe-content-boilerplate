@@ -36,7 +36,7 @@
         "nswdpc/silverstripe-elemental-banner": "^2 || ^3",
         "nswdpc/silverstripe-elemental-decoratedcontent": "^2 || ^3",
         "nswdpc/silverstripe-elemental-feature-video": "^2 || ^3",
-        "nswdpc/silverstripe-elemental-iframe": "^2",
+        "nswdpc/silverstripe-elemental-iframe": "^2 || ^3",
         "nswdpc/silverstripe-elemental-image": "^2",
         "nswdpc/silverstripe-elemental-links": "^2 || ^3",
         "nswdpc/silverstripe-elemental-modeladmin": "^2",
